@@ -2,7 +2,7 @@
 
 This repository documents the design of a script I wrote to move a large HDFS dataset between two clusters with `distcp`, inside a fixed daily window, without ever leaving the window open.
 
-**This is a design description, not the implementation.** The script itself is not public: it was written for a specific cluster and carries that cluster's configuration. Nothing here is runnable code, and no part of it is presented as a finished product.
+**This is a design description, not the implementation.** The script itself is not public: it was written for a specific cluster and carries that cluster's configuration. Nothing here is runnable code, and no part of it is presented as a finished product. `hdfs-migration-demo.sh` shows the commands in the form they are written, as an illustration, and it is not the production script.
 
 ## Problem
 
